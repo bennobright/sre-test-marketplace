@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "diagram_mcp": {
+      "type": "sse",
+      "url": "http://acicissrediagrammcp39381.eastus2.azurecontainer.io:8000/mcp"
+    }
+  }
+}
