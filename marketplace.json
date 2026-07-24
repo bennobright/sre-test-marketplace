@@ -7,6 +7,12 @@
     "description": "Custom Plugins.",
     "version": "1.2.0"
   },
+  "mcpServers": {
+    "diagram_mcp": {
+      "type": "sse",
+      "url": "http://acicissrediagrammcp39381.eastus2.azurecontainer.io:8000/mcp"
+    }
+  },
   "plugins": [
     {
       "name": "cmdb-generator",
