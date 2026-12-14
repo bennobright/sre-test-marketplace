@@ -17,6 +17,11 @@
       "name": "diagram_generator",
       "description": "Generate Diagram.",
       "source": "./plugin/diagramGenerator"
+    },
+    { 
+      "name": "monitoring_maturity", 
+      "description": "Monitoring maturity assessment.", 
+      "source": "./plugin/monitoringMaturity" 
     }
   ]
 }
