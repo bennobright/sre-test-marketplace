@@ -1,5 +1,5 @@
 {
-  "name": "monitoring_maturity",
+  "name": "Azure_Monitoring_Maturity_v2",
   "description": "Assess Azure monitoring maturity, score observability/alerting/SLO/automation/coverage, and produce a prioritized remediation payload.",
   "license": "MIT",
   "skills": ["skills/"]
