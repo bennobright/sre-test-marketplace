@@ -1,0 +1,3 @@
+interface:
+  display_name: "Azure Monitoring Maturity"
+  short_description: "Assess Azure observability and plan remediation without executing changes"

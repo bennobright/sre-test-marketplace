@@ -1,0 +1,5 @@
+# resource_discovery stage
+
+Inventory authorized Azure scope using read-only APIs. Collect resource_id, resource_name, resource_type, subscription_id, resource_group, location, discovery timestamp, tags/owner when accessible, and status. Capture dependency edges only when supported by evidence such as explicit resource references, private endpoint links, backend pools or observed service mapping. Mark criticality and confidence as unknown when not established. Preserve incomplete and failed entries with reasons; exclude confirmed decommissioned resources from the active assessment while reporting changes only when historical evidence exists. Do not invent week-over-week deltas or automatically schedule runs.
+
+Produce `discovery.json`: `{ "run_id":"", "scope":{}, "status":"success|partial|failed", "resources":[], "dependencies":[], "warnings":[], "errors":[], "evidence":[] }`. Each resource must have an ARM resource ID when known; use an explicit unknown marker otherwise. Send the discovered resource list to mon_maturity. Generate an SVG dependency diagram only from verified relationships, distinguishing unknowns.

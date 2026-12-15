@@ -1,0 +1,24 @@
+{
+  "handoff_metadata": {
+    "source_agent": "MonitoringMaturity",
+    "target_agent": "mon_remediation",
+    "payload_version": "1.0",
+    "run_id": "",
+    "generated_at_utc": ""
+  },
+  "workload_context": {
+    "subscription_ids": [],
+    "environment": "Insufficient Data",
+    "scope": {}
+  },
+  "assessment_summary": {
+    "overall_maturity_score": null,
+    "maturity_level": "Insufficient Data",
+    "resources_assessed": 0,
+    "total_gaps": 0,
+    "evidence_coverage_pct": null
+  },
+  "remediation_items": [],
+  "observability_coverage": {},
+  "artifact_manifest": []
+}

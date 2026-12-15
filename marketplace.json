@@ -22,6 +22,11 @@
       "name": "monitoring_maturity", 
       "description": "Monitoring maturity assessment.", 
       "source": "./plugin/monitoringMaturity" 
+    },
+    { 
+      "name": "monitoring_maturity_v2", 
+      "description": "Azure Monitoring Maturity", 
+      "source": "./plugin/mon-maturity" 
     }
   ]
 }
