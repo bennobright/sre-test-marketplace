@@ -3,6 +3,6 @@
   "version": "1.0.0",
   "description": "Azure DevOps MCP integration for Azure SRE Agent", 
   "license": "MIT",
-  "skills": ["skills/"],
+  "skills": [],
   "mcpServers": ".mcp.json"
 }
