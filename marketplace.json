@@ -27,6 +27,11 @@
       "name": "monitoring_maturity_v2", 
       "description": "Azure Monitoring Maturity", 
       "source": "./plugin/mon-maturity" 
+    },
+    {
+      "name": "simple-ado-mcp",
+      "description": "Azure DevOps MCP integration for Azure SRE Agent.",
+      "source": "./plugin/simple-ado-mcp"
     }
   ]
 }

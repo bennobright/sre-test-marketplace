@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "SimpleADOMCP": {
+      "type": "http",
+      "url": "http://aciaimafadomcp7348.eastus2.azurecontainer.io:8000/mcp"
+    }
+  }
+}
