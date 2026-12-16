@@ -1,8 +1,8 @@
 {
   "name": "simple-ado-mcp",
   "version": "1.0.0",
-  "description": "Azure DevOps MCP integration for Azure SRE Agent",
-  "author": {
-    "name": "Platform Engineering"
-  }
+  "description": "Azure DevOps MCP integration for Azure SRE Agent", 
+  "license": "MIT",
+  "skills": ["skills/"],
+  "mcpServers": ".mcp.json"
 }
